@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Header & Navigation -->
+  <header id="site-header" class="header">
+    <h1 class="site-title">My Portfolio</h1>
+    <nav aria-label="Primary Navigation" class="navbar">
+      <ul class="nav-list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <h2 class="section-heading">About Me</h2>
+      <div class="avatar-wrapper">
+        <img
+          src="c:\Users\niyati ahuja\Downloads\image.ppf.jpeg"
+          alt="Illustration of John Doe in a blue suit and red tie"
+          class="profile-img"
+        />
+      </div>
+      <p class="bio-text">
+        Hello! My name is John Doe. I am learning web development and this is my first portfolio website.
+      </p>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <h2 class="section-heading">My Skills</h2>
+      <table class="skills-table">
+        <thead>
+          <tr>
+            <th scope="col">Skill</th>
+            <th scope="col">Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Learning</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <h2 class="section-heading">My Projects</h2>
+      <div class="projects-container">
+        <article class="project-card">
+          <h3 class="project-title">Project 1</h3>
+          <p class="project-desc">A simple HTML &amp; CSS webpage.</p>
+        </article>
+        <article class="project-card">
+          <h3 class="project-title">Project 2</h3>
+          <p class="project-desc">Another awesome mini project.</p>
+        </article>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <h2 class="section-heading">Contact Me</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="name" class="form-label">Name:</label>
+          <div class="form-input-cell">
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-input"
+              placeholder="Enter your name"
+              required
+              minlength="2"
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="email" class="form-label">Email:</label>
+          <div class="form-input-cell">
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-input"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="message" class="form-label">Message:</label>
+          <div class="form-input-cell">
+            <textarea
+              id="message"
+              name="message"
+              class="form-textarea"
+              rows="3"
+              placeholder="Write your message"
+              required
+              minlength="5"
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="form-submit-row">
+          <button type="submit" class="btn submit-btn">Send</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Fixed Back to Top Button -->
+  <a href="#top" class="back-to-top" aria-label="Back to Top">&uarr; Back to Top</a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
